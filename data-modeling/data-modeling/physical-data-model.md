@@ -128,6 +128,24 @@ Enterprise numeric identifiers will uniquely identify integrated business entiti
 
 Identifiers will be assigned through controlled integration processes.
 
+
+### Standard Tables vs Hybrid Tables
+
+Snowflake standard tables are selected for this enterprise
+data warehouse because they are optimized for analytical
+workloads and large-scale data processing.
+
+Unlike hybrid tables, standard tables do not enforce
+primary key, foreign key or unique key constraints.
+
+Hybrid tables enforce these constraints and are better
+suited for transactional workloads.
+
+The enterprise data platform will maintain data integrity
+through controlled ingestion, duplicate detection,
+referential integrity checks and data quality validation.
+
+
 ### Foreign Keys
 
 Foreign keys will document relationships across enterprise tables and schemas.
