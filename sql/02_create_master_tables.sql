@@ -1,4 +1,4 @@
-
+ 
 -- =====================================================
 -- Project: Enterprise Data Architecture
 -- Script: 02_create_master_tables.sql
