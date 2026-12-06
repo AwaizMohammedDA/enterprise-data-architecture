@@ -87,16 +87,17 @@ clearly assigned owners.
 
 ## 6. Governance Workflows
 
+
 ### Business Term Approval
 
 ```mermaid
 flowchart TD
     A[Business Term Request] --> B[Data Steward Review]
-    B --> C[Data Architect Impact Assessment]
+    B --> C[Architecture and Impact Review]
     C --> D[Data Owner Review]
     D --> E{Cross-Domain Conflict?}
     E -->|Yes| F[Governance Council]
-    E -->|No| G[Owner Decision]
+    E -->|No| G[Data Owner Decision]
     F --> H{Approved?}
     G --> H
     H -->|Yes| I[Publish Business Term]
@@ -104,6 +105,7 @@ flowchart TD
     J --> B
     I --> K[Map to Technical Metadata]
 ```
+
 
 ### Data Quality Issue Management
 
