@@ -1,25 +1,52 @@
+
 # Metadata Architecture
 
-> Status: Work in Progress
+## 1. Overview
 
-## Purpose
+The metadata architecture supports metadata management,
+data discovery, lineage, impact analysis and data quality
+monitoring for the retail data warehouse.
 
-Enterprise metadata ingestion, cataloging, lineage and business glossary management.
+## 2. Architecture
 
-## Architecture Diagram
+```mermaid
+flowchart LR
+    A[Source Systems] --> B[Metadata Extraction]
+    B --> D[Metadata Repository]
+    C[Data Models and Business Definitions] --> D
+    D --> E[Data Catalog]
+    D --> F[Data Lineage]
+    D --> G[Impact Analysis]
+    D --> H[Data Quality Monitoring]
+```
 
-To be developed.
+## 3. Metadata Capabilities
 
-## Design Specifications
+| Capability | Description |
+|---|---|
+| Data Catalog | Metadata discovery and business definitions |
+| Data Lineage | Upstream source traceability |
+| Impact Analysis | Downstream dependency analysis |
+| Data Quality Monitoring | Validation rules and execution results |
 
-To be developed.
+## 4. Metadata Types
 
-## Architecture Decisions
+| Type | Description |
+|---|---|
+| Business | Business terms, definitions and ownership |
+| Technical | Models, tables, columns and mappings |
+| Operational | Data quality execution results |
 
-To be documented.
+## 5. Implementation
 
-## Implementation Status
+- Metadata Repository: Snowflake GOVERNANCE schema
+- Metadata Extraction: SQL and Python
+- Physical Metadata: Snowflake Information Schema
+- Business Metadata: Manual registration
+- Lineage: Source-to-target mappings
+- Reporting: SQL views
 
-Design and documentation pending.
+Data lineage and impact analysis use the same
+source-to-target metadata relationships.
 
-[Return to Architecture Index](README.md)
+Status: Design Draft
